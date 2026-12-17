@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imam Muhammad Bukharey | Portfolio</title>
+  <meta name="description" content="Portfolio of Imam Muhammad Bukharey, Business Statistics student at Pacific States University, Los Angeles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Imam <span>Bukharey</span></a>
+
+      <nav id="nav-menu" class="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Interactive feature 3: dark-mode toggle (see script.js) -->
+        <button id="theme-toggle" class="icon-btn" aria-label="Switch to dark mode">🌙</button>
+        <!-- Mobile menu button (see script.js) -->
+        <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HOME / HERO ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Business Statistics · Pacific States University</p>
+          <h1>Hi, I'm <span class="accent">Imam Muhammad Bukharey</span></h1>
+          <p class="lead">
+            A Business Statistics student in Los Angeles who brings together marketing experience,
+            data analysis and web development. I am an IEEE ETIC-2026 co-author and I enjoy turning
+            ideas into useful, data-driven products.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="Imam_Muhammad_Bukharey_Resume.pdf" target="_blank" rel="noopener">📄 View My Résumé</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/imam-muhammad-bukharey-474649394" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://github.com/IMDB5524" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+            <a href="https://www.instagram.com/imam_md_bukharey" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+            <a href="https://www.facebook.com/imam.bukhary007" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+            <a href="https://wa.me/12134368392" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/profile.jpg" alt="Portrait of Imam Muhammad Bukharey in a grey suit">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am from Sylhet, Bangladesh, and have lived in the United States for almost five years.
+              I am currently pursuing a <strong>BBA in Business Statistics at Pacific States University (2026–2030)</strong>,
+              after earning an <strong>Associate Degree in Marketing from Los Angeles City College</strong> (GPA 3.5).
+            </p>
+            <p>
+              Before PSU I worked for a year as a <strong>Marketing Executive at A &amp; E Fuels Inc.</strong>, building
+              client relationships, planning promotions and tracking market trends. That work showed me how much better
+              business decisions become when they are backed by data, which is why I chose statistics.
+            </p>
+            <p>
+              <strong>Interests:</strong> business analytics, data-driven marketing, web development, and research on
+              emerging technology. I am looking for internship and entry-level opportunities in these areas.
+            </p>
+          </div>
+          <div class="facts">
+            <div class="fact"><span class="fact-num">3</span><span>IEEE ETIC-2026 papers co-authored</span></div>
+            <div class="fact"><span class="fact-num">5</span><span>Languages: English, Bangla, Hindi, Urdu, Spanish</span></div>
+            <div class="fact"><span class="fact-num">1 yr</span><span>Marketing Executive experience</span></div>
+            <div class="fact"><span class="fact-num">3.5</span><span>GPA, A.A. Marketing, LACC</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PHOTO SLIDER ================= -->
+    <!-- Interactive feature 1: image slider (see script.js, "PHOTO SLIDER") -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Moments &amp; Milestones</h2>
+        <div class="slider" id="slider" tabindex="0" aria-roledescription="carousel" aria-label="Photo gallery">
+          <div class="slides" id="slides"><!-- slides are built by JavaScript --></div>
+          <button class="slider-btn prev" id="prev-btn" aria-label="Previous photo">‹</button>
+          <button class="slider-btn next" id="next-btn" aria-label="Next photo">›</button>
+          <div class="slider-caption">
+            <h3 id="caption-title"></h3>
+            <p id="caption-text"></p>
+          </div>
+        </div>
+        <div class="slider-footer">
+          <div class="dots" id="dots"></div>
+          <button id="play-btn" class="btn btn-small">⏸ Pause</button>
+          <span id="slide-counter" class="counter"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESEARCH ================= -->
+    <section id="research" class="section">
+      <div class="container">
+        <h2 class="section-title">Research &amp; Certificates</h2>
+        <p class="section-intro">
+          At the <strong>IEEE Engineering, Technology &amp; Innovation Conference (ETIC-2026)</strong>, held at Pacific States
+          University in Los Angeles on December 11–12, 2026, I received a Certificate of Appreciation as
+          <strong>co-author</strong> of three research papers. Tap a certificate to open the PDF.
+        </p>
+        <div class="cert-grid">
+          <a class="cert-card" href="certificates/cert-healthcare.pdf" target="_blank" rel="noopener">
+            <img src="certificates/cert-healthcare.jpg" alt="ETIC-2026 co-author certificate, healthcare ecosystems paper" loading="lazy">
+            <div class="cert-body">
+              <span class="tag">Healthcare · FinTech</span>
+              <h3>Value-Driven Healthcare Ecosystems</h3>
+              <p>Decentralized Science, Programmable Finance, and Post-Quantum Architecture for Next Generation Medical Governance.</p>
+            </div>
+          </a>
+          <a class="cert-card" href="certificates/cert-left-turn.pdf" target="_blank" rel="noopener">
+            <img src="certificates/cert-left-turn.jpg" alt="ETIC-2026 co-author certificate, left-turn decision paper" loading="lazy">
+            <div class="cert-body">
+              <span class="tag">AI · Autonomous Driving</span>
+              <h3>Counterfactual Imitation Learning</h3>
+              <p>Counterfactual Imitation Learning with Scene Rollout Simulation for Unprotected Left-Turn Decision Making.</p>
+            </div>
+          </a>
+          <a class="cert-card" href="certificates/cert-occupancy-flow.pdf" target="_blank" rel="noopener">
+            <img src="certificates/cert-occupancy-flow.jpg" alt="ETIC-2026 co-author certificate, occupancy flow paper" loading="lazy">
+            <div class="cert-body">
+              <span class="tag">AI · Explainability</span>
+              <h3>Explainable Occupancy Flow Forecasting</h3>
+              <p>An Explainable Conceptual Framework for Neural Occupancy Flow Forecasting and Long-Horizon Trajectory Planning in Mixed Traffic Environments.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <!-- Interactive feature 2: project filter (see script.js, "PROJECT FILTER") -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="filter-bar" id="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web Apps</button>
+          <button class="filter-btn" data-filter="research">Research</button>
+        </div>
+        <p id="filter-status" class="filter-status" aria-live="polite"></p>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="web">
+            <span class="tag">Web App</span>
+            <h3>DailyBudget: Personal Finance App</h3>
+            <p><strong>What it does:</strong> a multi-user budgeting app for daily spending, monthly category budgets, bills, savings goals, reports and CSV export.</p>
+            <p><strong>My contribution:</strong> planned the features, built the single-page front end and published it on GitHub Pages.</p>
+            <p class="tools"><strong>Tools &amp; concepts:</strong> HTML, CSS, JavaScript, Supabase (database + login), GitHub Pages, functions, conditionals, loops.</p>
+            <a class="link" href="https://imdb5524.github.io/homebase-App/" target="_blank" rel="noopener">View sample project →</a>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <span class="tag">Web App</span>
+            <h3>Personal Portfolio Website</h3>
+            <p><strong>What it does:</strong> this site. It introduces me, shows my research and projects, and links to my résumé and social profiles.</p>
+            <p><strong>My contribution:</strong> designed and coded the whole site, including the photo slider, project filter and dark-mode toggle.</p>
+            <p class="tools"><strong>Tools &amp; concepts:</strong> HTML, CSS (Grid, Flexbox, media queries), JavaScript functions, if/else, for loops, event listeners, localStorage.</p>
+            <a class="link" href="https://github.com/IMDB5524" target="_blank" rel="noopener">View source on GitHub →</a>
+          </article>
+
+          <article class="project-card" data-category="research">
+            <span class="tag">Research</span>
+            <h3>Value-Driven Healthcare Ecosystems</h3>
+            <p><strong>What it does:</strong> proposes a healthcare governance model built on decentralized science, programmable finance and post-quantum security.</p>
+            <p><strong>My contribution:</strong> co-author; presented at IEEE ETIC-2026.</p>
+            <p class="tools"><strong>Topics:</strong> DeSci, blockchain finance, post-quantum architecture.</p>
+            <a class="link" href="certificates/cert-healthcare.pdf" target="_blank" rel="noopener">View certificate →</a>
+          </article>
+
+          <article class="project-card" data-category="research">
+            <span class="tag">Research</span>
+            <h3>Counterfactual Imitation Learning</h3>
+            <p><strong>What it does:</strong> studies how self-driving systems can learn safer unprotected left turns by simulating "what-if" scenes.</p>
+            <p><strong>My contribution:</strong> co-author at IEEE ETIC-2026.</p>
+            <p class="tools"><strong>Topics:</strong> machine learning, simulation, autonomous vehicles.</p>
+            <a class="link" href="certificates/cert-left-turn.pdf" target="_blank" rel="noopener">View certificate →</a>
+          </article>
+
+          <article class="project-card" data-category="research">
+            <span class="tag">Research</span>
+            <h3>Explainable Occupancy Flow Forecasting</h3>
+            <p><strong>What it does:</strong> an explainable framework for forecasting traffic movement and planning long-horizon vehicle trajectories.</p>
+            <p><strong>My contribution:</strong> co-author at IEEE ETIC-2026.</p>
+            <p class="tools"><strong>Topics:</strong> neural networks, explainable AI, trajectory planning.</p>
+            <a class="link" href="certificates/cert-occupancy-flow.pdf" target="_blank" rel="noopener">View certificate →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-intro">Open to internships, research collaboration and data or marketing roles.</p>
+        <div class="contact-grid">
+          <a class="contact-card" href="mailto:imambukharey01@gmail.com"><span class="c-icon">✉️</span><span><strong>Email</strong>imambukharey01@gmail.com</span></a>
+          <a class="contact-card" href="tel:+12134368392"><span class="c-icon">📞</span><span><strong>Phone</strong>(213) 436-8392</span></a>
+          <a class="contact-card" href="https://wa.me/12134368392" target="_blank" rel="noopener"><span class="c-icon">💬</span><span><strong>WhatsApp</strong>Message me</span></a>
+          <a class="contact-card" href="https://www.linkedin.com/in/imam-muhammad-bukharey-474649394" target="_blank" rel="noopener"><span class="c-icon">💼</span><span><strong>LinkedIn</strong>Imam Muhammad Bukharey</span></a>
+          <a class="contact-card" href="https://www.instagram.com/imam_md_bukharey" target="_blank" rel="noopener"><span class="c-icon">📸</span><span><strong>Instagram</strong>@imam_md_bukharey</span></a>
+          <a class="contact-card" href="https://www.facebook.com/imam.bukhary007" target="_blank" rel="noopener"><span class="c-icon">👥</span><span><strong>Facebook</strong>imam.bukhary007</span></a>
+          <a class="contact-card" href="https://github.com/IMDB5524" target="_blank" rel="noopener"><span class="c-icon">💻</span><span><strong>GitHub</strong>IMDB5524</span></a>
+          <a class="contact-card" href="Imam_Muhammad_Bukharey_Resume.pdf" target="_blank" rel="noopener"><span class="c-icon">📄</span><span><strong>Résumé</strong>View My Résumé (PDF)</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Imam Muhammad Bukharey · Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
